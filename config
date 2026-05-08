@@ -1,0 +1,8 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://github.com/phamtientrung8a11-pixel/baitap.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
